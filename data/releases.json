@@ -51,24 +51,24 @@
     ]
   },
   "omicexplorer": {
-    "tag_name": "v0.5.6",
-    "published_at": "2026-11-28T02:36:54Z",
-    "html_url": "https://github.com/yjzhng/OmicExplorer/releases/tag/v0.5.6",
+    "tag_name": "v0.6.0",
+    "published_at": "2026-11-29T17:38:55Z",
+    "html_url": "https://github.com/yjzhng/OmicExplorer/releases/tag/v0.6.0",
     "assets": [
       {
-        "name": "OmicExplorer-0.5.6-arm64.dmg",
-        "browser_download_url": "https://github.com/yjzhng/OmicExplorer/releases/download/v0.5.6/OmicExplorer-0.5.6-arm64.dmg",
-        "size": 103642882
+        "name": "OmicExplorer-0.6.0-arm64.dmg",
+        "browser_download_url": "https://github.com/yjzhng/OmicExplorer/releases/download/v0.6.0/OmicExplorer-0.6.0-arm64.dmg",
+        "size": 103616558
       },
       {
-        "name": "OmicExplorer-0.5.6-x64.dmg",
-        "browser_download_url": "https://github.com/yjzhng/OmicExplorer/releases/download/v0.5.6/OmicExplorer-0.5.6-x64.dmg",
-        "size": 110864528
+        "name": "OmicExplorer-0.6.0-x64.dmg",
+        "browser_download_url": "https://github.com/yjzhng/OmicExplorer/releases/download/v0.6.0/OmicExplorer-0.6.0-x64.dmg",
+        "size": 110815805
       },
       {
-        "name": "OmicExplorer-0.5.6-x64.exe",
-        "browser_download_url": "https://github.com/yjzhng/OmicExplorer/releases/download/v0.5.6/OmicExplorer-0.5.6-x64.exe",
-        "size": 86953246
+        "name": "OmicExplorer-0.6.0-x64.exe",
+        "browser_download_url": "https://github.com/yjzhng/OmicExplorer/releases/download/v0.6.0/OmicExplorer-0.6.0-x64.exe",
+        "size": 86957621
       }
     ]
   },
